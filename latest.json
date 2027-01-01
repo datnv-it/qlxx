@@ -3,9 +3,9 @@
  "released": "2027-01-01",
  "notes": "BieuIn",
  "url": "QLXX_0.4.3.1.upd",
- "sha256": "987d9e088215ddc50c0691b9c0af7cf6fc4f12fce1fa2f9b84be6a19ca78b33b",
+ "sha256": "2ba1c3cd316e40cb7f1a8ece4aba450b530e6afd4bc91f7cbdcec545543248e8",
  "exe": {
   "url": "QLXX_0.4.3.1_exe.upd",
-  "sha256": "a211d1c96dcba635dbd3b9bc6eacce816a8fe98a45edb04fc8550f2c76778b5e"
+  "sha256": "765dbfdf237aac7005cb2a0b8ce16e044b9450ccd7c1e3b139bd610e633b7e13"
  }
 }
