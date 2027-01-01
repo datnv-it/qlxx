@@ -1,11 +1,11 @@
 {
- "version": "0.4.3",
+ "version": "0.4.3.1",
  "released": "2027-01-01",
- "notes": "Thêm logo",
- "url": "QLXX_0.4.3.upd",
- "sha256": "f466dd15c4549c8d7d77f2f6452e675284c34e217d9f6c4ee47e200b86b6dc70",
+ "notes": "BieuIn",
+ "url": "QLXX_0.4.3.1.upd",
+ "sha256": "987d9e088215ddc50c0691b9c0af7cf6fc4f12fce1fa2f9b84be6a19ca78b33b",
  "exe": {
-  "url": "QLXX_0.4.3_exe.upd",
-  "sha256": "cda0c9e3cd3cccd4cc486b39a739134ded52ddb243e74757a297767dcc82b53f"
+  "url": "QLXX_0.4.3.1_exe.upd",
+  "sha256": "a211d1c96dcba635dbd3b9bc6eacce816a8fe98a45edb04fc8550f2c76778b5e"
  }
 }
