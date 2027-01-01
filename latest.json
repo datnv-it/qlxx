@@ -1,11 +1,11 @@
 {
- "version": "0.4.4",
- "released": "2026-12-31",
- "notes": "Thay đổi sổ thành sổ theo dõi",
- "url": "QLXX_0.4.4.upd",
- "sha256": "25f0a3e9e403a214ec529c168a8ef7ca449245b9cccb5e5f2a65094de5dc3bdc",
+ "version": "0.4.3",
+ "released": "2027-01-01",
+ "notes": "Thêm logo",
+ "url": "QLXX_0.4.3.upd",
+ "sha256": "f466dd15c4549c8d7d77f2f6452e675284c34e217d9f6c4ee47e200b86b6dc70",
  "exe": {
-  "url": "QLXX_0.4.4_exe.upd",
-  "sha256": "801cdb9d5c05240ea7d1b5fa2a96a683494fff9143daa8dad44875c0a0588d76"
+  "url": "QLXX_0.4.3_exe.upd",
+  "sha256": "cda0c9e3cd3cccd4cc486b39a739134ded52ddb243e74757a297767dcc82b53f"
  }
 }
